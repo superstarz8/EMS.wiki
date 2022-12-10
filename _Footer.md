@@ -1,3 +1,2 @@
-[Home](https://github.com/superstarz8/EMS/wiki)
-
-* Installation
+* [Home](https://github.com/superstarz8/EMS/wiki)
+* [Installation](https://github.com/superstarz8/EMS/installation)
